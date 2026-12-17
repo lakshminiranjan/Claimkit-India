@@ -1,0 +1,3 @@
+supplier_name,supplier_udyam_reg_date,supplier_status,invoice_no,buyer_name,buyer_gstin,invoice_date,acceptance_date,agreed_payment_days,invoice_amount_inr,part_payments,tds_deducted_inr,credit_notes_inr,dispute_flag,po_or_work_order,delivery_proof,acceptance_proof,ledger_entry,reminder_trail,notes
+Example Supplier Pvt Ltd,2023-04-01,small,SAMPLE-001,Example Buyer Ltd,29ABCDE1234F1Z5,2026-01-10,2026-01-15,45,250000,2026-03-01:50000,2500,0,N,Y,Y,Y,Y,Y,Fictional sample row - replace with real data
+Example Supplier Pvt Ltd,2023-04-01,small,SAMPLE-002,Example Buyer Ltd,29ABCDE1234F1Z5,2026-02-05,2026-02-12,30,180000,,0,5000,Y,Y,Y,N,Y,N,Fictional sample row - acceptance proof and reminders missing
